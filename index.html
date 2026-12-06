@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Look up any Warframe item, see its recipe and exactly where to farm each resource, plan several crafts and track your progress.">
+<title>Farm Finder</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-tab="view">
+<nav class="nav"><div class="navin">
+  <span class="brand"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 7v10l9 5 9-5V7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/></svg>Farm Finder</span>
+  <span class="navnote">Drop tables refresh weekly</span>
+</div></nav>
+<header class="hero">
+  <h1>Where to farm anything.</h1>
+  <p class="lede">Search an item, prime part, relic or resource. See the recipe, the best mission for every piece, and track what you've collected.</p>
+  <div class="sbox">
+    <svg class="sic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    <input id="q" type="search" placeholder="Search items, prime parts, relics…" autocomplete="off" aria-label="Search">
+    <kbd class="kbd">/</kbd>
+    <div class="sug" id="sug" role="listbox"></div>
+  </div>
+  <div class="chips" id="recent" aria-label="Recent"></div>
+</header>
+<main class="grid">
+  <section class="card pane" id="view" data-pane="view"><p class="empty" id="loading">Loading the item database…</p></section>
+  <aside class="side">
+    <div class="card pane" id="plan" data-pane="plan"></div>
+    <div class="card pane" id="trk" data-pane="trk"></div>
+  </aside>
+</main>
+<footer class="foot" id="foot">
+  <p>Data: official PC drop tables (via the WFCD drop-data mirror), WFCD item data, and wiki.warframe.com modules for recipes, planet resources, Dark Sector bonuses and relics. Spots marked <span class="tag w">Wiki guide</span> come from wiki farming guides. <span class="tag">Ranked</span> spots follow your preference: Survival and Defense first, Dark Sector nodes on top.</p>
+  <p>Fan-made tool. Not affiliated with Digital Extremes.</p>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<nav class="tabs" aria-label="Sections">
+  <button data-tab-btn="view" aria-selected="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Look up</button>
+  <button data-tab-btn="plan" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 9h8M8 13h8M8 17h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Planner<i></i></button>
+  <button data-tab-btn="trk" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Farming list<i></i></button>
+</nav>
+<script src="app.js"></script>
+</body>
+</html>

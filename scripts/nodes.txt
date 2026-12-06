@@ -1,0 +1,103 @@
+Apollodorus|Mercury|Survival|Infested|6|11|
+Lares|Mercury|Defense|Infested|6|11|
+Odin|Mercury|Interception|Grineer|6|11|
+Tolstoj|Mercury|Assassination|Grineer|8|10|
+Cytherean|Venus|Interception|Corpus|3|8|
+Kiliken|Venus|Excavation|Corpus|3|8|
+Malva|Venus|Survival|Infested|8|18|0.1
+Romula|Venus|Defense|Infested|8|18|0.1
+Tessera|Venus|Defense|Corpus|3|8|
+V Prime|Venus|Survival|Corpus|3|8|
+Fossa|Venus|Assassination|Corpus|6|8|
+Everest|Earth|Excavation|Grineer|1|6|
+Gaia|Earth|Interception|Grineer|1|6|
+Lith|Earth|Defense|Grineer|1|6|
+Coba|Earth|Defense|Infested|6|16|0.15
+Tikal|Earth|Excavation|Infested|6|16|0.15
+Oro|Earth|Assassination|Grineer|20|25|
+Alator|Mars|Interception|Grineer|8|13|
+Augustus|Mars|Excavation|Grineer|9|14|
+Kadesh|Mars|Defense|Infested|10|20|0.2
+Olympus|Mars|Disruption|Grineer|15|20|
+Spear|Mars|Defense|Grineer|8|13|
+Wahiba|Mars|Survival|Infested|10|20|0.2
+War|Mars|Assassination|Grineer|11|13|
+Gulliver|Phobos|Defense|Corpus|10|15|
+Stickney|Phobos|Survival|Corpus|10|15|
+Zeugma|Phobos|Survival|Infested|15|25|0.25
+Iliad|Phobos|Assassination|Corpus|13|15|
+Hyf|Deimos|Defense|Infested|15|20|
+Terrorem|Deimos|Survival|Infested|25|35|
+Magnacidium|Deimos|Assassination|Infested|20|25|
+Casta|Ceres|Defense|Grineer|12|17|
+Cinxia|Ceres|Interception|Grineer|12|17|
+Draco|Ceres|Survival|Grineer|12|17|
+Gabii|Ceres|Survival|Infested|15|25|0.35
+Seimeni|Ceres|Defense|Infested|15|25|0.35
+Exta|Ceres|Assassination|Grineer|14|16|
+Callisto|Jupiter|Interception|Corpus|15|20|
+Elara|Jupiter|Survival|Corpus|15|20|
+Ganymede|Jupiter|Disruption|Corpus|30|35|
+Io|Jupiter|Defense|Corpus|15|20|
+Cameria|Jupiter|Survival|Infested|20|30|0.2
+Sinai|Jupiter|Defense|Infested|20|30|0.2
+Themisto|Jupiter|Assassination|Corpus|18|20|
+Ose|Europa|Interception|Corpus|18|23|
+Paimon|Europa|Defense|Corpus|18|23|
+Valefor|Europa|Excavation|Corpus|18|23|
+Cholistan|Europa|Excavation|Infested|23|33|0.25
+Larzac|Europa|Defense|Infested|23|33|0.25
+Naamah|Europa|Assassination|Corpus|21|23|
+Helene|Saturn|Defense|Grineer|21|26|
+Piscinas|Saturn|Survival|Infested|26|36|0.2
+Rhea|Saturn|Interception|Grineer|21|26|
+Titan|Saturn|Survival|Grineer|21|26|
+Tethys|Saturn|Assassination|Grineer|24|26|
+Assur|Uranus|Survival|Infested|25|35|0.25
+Caelus|Uranus|Interception|Grineer|24|29|
+Ophelia|Uranus|Survival|Grineer|24|29|
+Stephano|Uranus|Defense|Grineer|24|29|
+Umbriel|Uranus|Interception|Grineer|24|29|
+Ur|Uranus|Disruption|Infested|30|35|0.25
+Titania|Uranus|Assassination|Grineer|27|29|
+Despina|Neptune|Excavation|Corpus|27|32|
+Kelashin|Neptune|Survival|Infested|30|40|0.3
+Laomedeia|Neptune|Disruption|Corpus|25|30|
+Proteus|Neptune|Defense|Corpus|27|32|
+Psamathe|Neptune|Assassination|Corpus|30|32|
+Cerberus|Pluto|Interception|Corpus|30|40|
+Outer Terminus|Pluto|Defense|Corpus|30|40|
+Palus|Pluto|Survival|Corpus|30|40|
+Hieracon|Pluto|Excavation|Infested|35|45|0.35
+Sechura|Pluto|Defense|Infested|35|45|0.35
+Hades|Pluto|Assassination|Corpus|35|45|
+Berehynia|Sedna|Interception|Grineer|30|40|
+Hydron|Sedna|Defense|Grineer|30|40|
+Selkie|Sedna|Survival|Grineer|30|40|
+Amarna|Sedna|Survival|Infested|35|45|0.25
+Sangeru|Sedna|Defense|Infested|35|45|0.25
+Kappa|Sedna|Disruption|Grineer|34|38|
+Merrow|Sedna|Assassination|Grineer|35|40|
+Kala-azar|Eris|Defense|Infested|30|40|
+Nimus|Eris|Survival|Infested|30|40|
+Xini|Eris|Interception|Infested|30|40|
+Akkad|Eris|Defense|Infested|35|45|0.3
+Zabala|Eris|Survival|Infested|35|45|0.3
+Mutalist Alad V Assassinate|Eris|Assassination|Infested|30|35|
+Apollo|Lua|Disruption|Corpus|35|40|
+Stöfler|Lua|Defense|Grineer|25|30|
+Tycho|Lua|Survival|Corpus|25|30|
+Yuvarium|Lua|Survival|Corrupted|25|30|
+Nabuk|Kuva Fortress|Defense|Grineer|30|32|
+Tamu|Kuva Fortress|Disruption|Grineer|35|40|
+Taveuni|Kuva Fortress|Survival|Grineer|32|37|
+Taranis|Void|Defense|Corrupted|10|15|
+Ani|Void|Survival|Corrupted|20|25|
+Belenus|Void|Defense|Corrupted|30|35|
+Mithra|Void|Interception|Corrupted|40|45|
+Mot|Void|Survival|Corrupted|40|45|
+Hepit|Void|Capture|Corrupted|10|15|
+Ukko|Void|Capture|Corrupted|30|35|
+Tuvul Commons|Zariman Ten Zero|Void Cascade|Grineer or Corpus|50|55|
+Everview Arc|Zariman Ten Zero|Void Flood|Grineer or Corpus|50|55|
+Oro Works|Zariman Ten Zero|Void Armageddon|Grineer or Corpus|50|55|
